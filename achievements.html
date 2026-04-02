@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | MY PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">NL</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="theme-toggle" id="theme-btn"><i class="fas fa-moon"></i></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Achievements</h2>
+            <div class="achievements-list">
+                <div class="achievement-card fade-in" style="background: var(--card-bg); padding: 30px; border-radius: 20px; border-left: 8px solid var(--accent-color); margin-bottom: 20px;">
+                    <h3 style="color: var(--accent-color); margin-bottom: 15px;">Swadha Foundation Scholarship</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.6;">Awarded full educational sponsorship in recognition of academic excellence and commitment to personal growth.</p>
+                </div>
+                <!-- Placeholder for more achievements -->
+                <div class="achievement-card fade-in" style="background: var(--card-bg); padding: 30px; border-radius: 20px; border: 1px dashed var(--accent-color); opacity: 0.7; text-align: center;">
+                    <p>New achievements will be added here...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Toggle -->
+    <div class="chatbot-toggle" id="chat-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <!-- Chatbot Window -->
+    <div class="chatbot-window" id="chat-window">
+        <div class="chatbot-header">
+            <h3>Ask Me About Latha</h3>
+            <span id="close-chat">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message">Hi! I'm Latha's assistant. Ask me about her skills or achievements!</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Type a message...">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

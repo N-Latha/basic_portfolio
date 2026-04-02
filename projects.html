@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | MY PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">NL</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="theme-toggle" id="theme-btn"><i class="fas fa-moon"></i></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <img src="assets/student_form.png" alt="Student Registration Form" class="project-img">
+                    <h3>Student Registration Form</h3>
+                    <p>Simple HTML-based form with input fields and labels</p>
+                    <div class="project-links" style="margin-top: 15px;">
+                        <a href="https://github.com/N-Latha" target="_blank" class="btn-small"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="case-study-student.html" class="btn-small outline">Learn More</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card fade-in">
+                    <img src="assets/sentiment_analysis.png" alt="Sentiment Analysis" class="project-img">
+                    <h3>Sentiment Analysis</h3>
+                    <p>Classifies text into positive, negative, or neutral using Logistic Regression and NLTK</p>
+                    <div class="project-links" style="margin-top: 15px;">
+                        <a href="https://github.com/N-Latha" target="_blank" class="btn-small"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="case-study-sentiment.html" class="btn-small outline">Learn More</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card fade-in">
+                    <img src="assets/portfolio_site.png" alt="Portfolio Website" class="project-img">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal portfolio built using HTML and CSS</p>
+                    <div class="project-links" style="margin-top: 15px;">
+                        <a href="https://github.com/N-Latha" target="_blank" class="btn-small"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="case-study-portfolio.html" class="btn-small outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Toggle -->
+    <div class="chatbot-toggle" id="chat-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <!-- Chatbot Window -->
+    <div class="chatbot-window" id="chat-window">
+        <div class="chatbot-header">
+            <h3>Ask Me About Latha</h3>
+            <span id="close-chat">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message">Hi! I'm Latha's assistant. Ask me about her skills or projects!</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Type a message...">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

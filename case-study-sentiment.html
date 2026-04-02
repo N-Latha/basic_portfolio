@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Sentiment Analysis | MY PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">NL</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="theme-toggle" id="theme-btn"><i class="fas fa-moon"></i></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container-content container">
+            <a href="projects.html" class="btn-small outline" style="margin-bottom: 20px;"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <h2 class="section-title">Case Study: Sentiment Analysis</h2>
+            <img src="assets/sentiment_analysis.png" alt="Sentiment Analysis" class="project-img-large" style="width: 100%; border-radius: 20px; margin-bottom: 30px;">
+            <div class="case-study-text">
+                <h3>Project Overview</h3>
+                <p>A machine learning-based project that classifies text feedback into positive, negative, or neutral sentiments using natural language processing techniques.</p>
+                
+                <h3>Challenges faced</h3>
+                <p>Handling diverse text inputs and preprocessing data (tokenization, removing stop words) for accurate model training was a significant challenge. Ensuring the model generalized well to unseen data required careful feature engineering.</p>
+                
+                <h3>Solution</h3>
+                <p>I implemented Logistic Regression using Python's NLTK library. The solution features a robust preprocessing pipeline and results are visualized with clear metrics to show the model's accuracy and performance.</p>
+                
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Text preprocessing with NLTK.</li>
+                    <li>Logistic Regression for classification.</li>
+                    <li>Data visualization using Matplotlib/Seaborn concepts.</li>
+                </ul>
+                
+                <div style="margin-top: 40px;">
+                    <a href="https://github.com/N-Latha" target="_blank" class="btn"><i class="fab fa-github"></i> View Repository</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

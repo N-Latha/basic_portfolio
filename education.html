@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | MY PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">NL</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="theme-toggle" id="theme-btn"><i class="fas fa-moon"></i></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Education</h2>
+            <div class="education-list">
+                <div class="education-item fade-in">
+                    <h3>B.Tech, Computer Science and Engineering (AI & ML)</h3>
+                    <p>Srinivasa Ramanujan Institute of Technology (Ananthapur)</p>
+                    <p><em>2023 – 2027</em> | GPA: 9.2</p>
+                </div>
+                <div class="education-item fade-in">
+                    <h3>Intermediate</h3>
+                    <p>Govt. Junior College (Dharmavaram)</p>
+                    <p><em>2021 – 2023</em> | GPA: 9.7</p>
+                </div>
+                <div class="education-item fade-in">
+                    <h3>Schooling (SSC)</h3>
+                    <p>BSR Municipal Girls High School (Dharmavaram)</p>
+                    <p><em>2019 – 2020</em> | GPA: 9.9</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Toggle -->
+    <div class="chatbot-toggle" id="chat-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <!-- Chatbot Window -->
+    <div class="chatbot-window" id="chat-window">
+        <div class="chatbot-header">
+            <h3>Ask Me About Latha</h3>
+            <span id="close-chat">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message">Hi! I'm Latha's assistant. Ask me about her skills or projects!</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Type a message...">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
